@@ -1,1 +1,1 @@
-Welcome to the JK_KotlinCompilerPluginHelloWorld wiki!
+Welcome to the KotlinCompilerPlugin HelloWorld wiki!
