@@ -9,4 +9,4 @@ open class CommonComponentRegistrar : ComponentRegistrar {
         project: MockProject,
         configuration: CompilerConfiguration
     ) {
-```kotlin
+}
