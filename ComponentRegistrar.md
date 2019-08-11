@@ -8,3 +8,5 @@ open class CommonComponentRegistrar : ComponentRegistrar {
         configuration: CompilerConfiguration
     ) {
 }
+
+}
