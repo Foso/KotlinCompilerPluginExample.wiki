@@ -1,5 +1,5 @@
 * You can find example code here:
-[Gradle Plugin](https://github.com/Foso/MpApt/tree/master/buildSrc)
+[Gradle Plugin](https://github.com/Foso/KotlinCompilerPluginExample/tree/master/buildSrc/compiler-plugin/gradle-plugin)
 
 1) Create a usual Kotlin-Jvm project
 2) Add dependencies:
